@@ -1,0 +1,11 @@
+Name,Email,Age,City
+  John Doe  ,john@example.com,28,  New York  
+,,,
+Jane Smith,jane@example.com,34,Los Angeles
+Bob Johnson,invalid-email,45,Chicago
+  Alice Brown  ,alice@example.com,  ,Boston
+ , , , 
+Charlie Davis,charlie@example.com,not_a_number,Seattle
+Eve Wilson,eve@example.com,29,Austin
+,frank@example.com,31,Denver
+Grace Lee,grace@example.com,26,Miami
